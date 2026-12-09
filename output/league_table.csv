@@ -1,0 +1,9 @@
+"intervention","comparator","icer_reported","low_reported","high_reported","price_year","source","icer_2025","low_2025","high_2025"
+"R21, national, MVIP-calibrated mortality (this study)","Current prevention",NA,NA,NA,2025,"This analysis, MVIP scenario",34.2284822056524,NA,NA
+"Insecticide-treated nets (systematic review median)","No ITN",27,8.15,110,2009,"White et al. Malar J 2011;10:337 (median; range across studies)",39.3428571428571,11.8757142857143,160.285714285714
+"Seasonal malaria chemoprevention (Sahel, 7 countries)","No SMC",NA,18.66,78.91,2016,"Gilmartin et al. Lancet Glob Health 2021;9:e199-e208 (range across countries)",NA,24.5062660944206,103.632875536481
+"R21 added to current prevention, seasonal north (this study)","Current prevention",NA,NA,NA,2025,"This analysis, base case",99.4170158474742,NA,NA
+"R21 added to current prevention, national (this study)","Current prevention",NA,NA,NA,2025,"This analysis, base case",146.056021741255,NA,NA
+"R21 added to current prevention, perennial zone (this study)","Current prevention",NA,NA,NA,2025,"This analysis, base case",169.617265426388,NA,NA
+"Indoor residual spraying (systematic review median)","No IRS",143,135,150,2009,"White et al. Malar J 2011;10:337 (median; range across studies)",208.371428571429,196.714285714286,218.571428571429
+"RTS,S added to current prevention, national (this study)","Current prevention",NA,NA,NA,2025,"This analysis, base case",528.949989662803,NA,NA

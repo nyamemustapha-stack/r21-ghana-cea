@@ -1,0 +1,4 @@
+"metric","mean","p2.5","p97.5"
+"Incremental cost R21 vs current (per 100,000)",1394987.49250386,922725.993554474,1945356.15612429
+"DALYs averted R21 vs current",9905.24520239064,5299.56196110657,16629.7319207059
+"ICER R21 vs current (ratio of means; interval from per-draw ICERs)",140.83321149558,70.3406003114471,293.030582113466

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and the archived code."
+title: "R21/Matrix-M malaria vaccine in Ghana: cost-effectiveness and budget impact model"
+authors:
+  - family-names: Nyame
+    given-names: Mustapha Murtala
+  - family-names: Banahene
+    given-names: David
+  - family-names: Sweeney
+    given-names: Sean
+  - family-names: Dye-Braumuller
+    given-names: Kyndall C.
+  - family-names: Yunusa
+    given-names: Ismaeel
+license: MIT
+version: "1.0.0"
+# doi: add the Zenodo DOI after the first release
