@@ -14,4 +14,5 @@ authors:
     given-names: Ismaeel
 license: MIT
 version: "1.0.0"
-# doi: add the Zenodo DOI after the first release
+doi: 10.5281/zenodo.25019243
+repository-code: "https://github.com/nyamemustapha-stack/r21-ghana-cea"
