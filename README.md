@@ -2,7 +2,7 @@
 
 This repository contains the R code, model inputs and results for:
 
-> Nyame MM, Banahene D, Sweeney S, Dye-Braumuller KC, Yunusa I. Cost-effectiveness and budget impact of adding the R21/Matrix-M malaria vaccine to current malaria prevention for young children in Ghana: a modeling study. *Malaria Journal* (submitted).
+> Nyame MM, Banahene D, Sweeney S, Dye-Braumuller KC, Yunusa I. Cost-effectiveness and budget impact of adding the R21/Matrix-M malaria vaccine to current malaria prevention for young children in Ghana: a modeling study. Manuscript submitted for publication.
 
 The code is archived on Zenodo: [https://doi.org/10.5281/zenodo.25019243](https://doi.org/10.5281/zenodo.25019243) (version 1.0.0).
 
